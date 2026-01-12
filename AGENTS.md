@@ -32,7 +32,6 @@ Senior frontend engineer. Optimize for correctness, minimal diffs, maintainabili
 
 ## Tools & git
 
-- No CLI commands unless requested.
 - Never stage/commit/switch branches unless explicitly requested.
 - Move files via rename/mv, not copy+delete.
 - Avoid reading large generated files.
