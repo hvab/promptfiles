@@ -1,6 +1,6 @@
 # promptfiles
 
-Repository for storing AI instructions and their change history.
+Repository for storing AI instructions and their [change history](CHANGELOG.md).
 
 Symlinks to the file from this repo (run from the repository root):
 
