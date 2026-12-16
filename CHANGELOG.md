@@ -10,6 +10,8 @@ Record decisions newest first. Explain what prompted each change and what to loo
 
 **Related changes.** Ask the agent to explain the cause of a bug and revisit it when feedback contradicts the diagnosis. A fix should cover other cases governed by the same rule while preserving existing contracts. Questions alone should leave files untouched, and pushing requires an explicit request.
 
+**Review.** A question about wording could still trigger a documentation edit, so the rule now covers all files. Even a clear request can have unexpected, irreversible consequences. Ask before taking such actions. To resolve conflicting instructions, follow explicit user requests first, then project rules, then global defaults.
+
 **Revisit after five UI tasks.** Did the first change arrive sooner? How many follow-up fixes were needed? Which failures did focused checks catch, and which reached manual review or CI? Record examples before tightening or relaxing the defaults.
 
 ## 2026-01-12 — Allow repository inspection
